@@ -1,0 +1,33 @@
+[project]
+name = 'Decentralized-Last-Mile-Delivery-and-Courier-Service-Network'
+description = ''
+authors = []
+telemetry = false
+cache_dir = '.\.cache'
+requirements = []
+[contracts.courier-registry]
+path = 'contracts/courier-registry.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.delivery-escrow-v1]
+path = 'contracts/delivery-escrow-v1.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.delivery-job-nft]
+path = 'contracts/delivery-job-nft.clar'
+clarity_version = 3
+epoch = '3.2'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
